@@ -18,6 +18,17 @@ import ChannelMessage from './Channel/Message';
 import { PublicKey } from './Core/Support/PublicKey';
 import { PrivateKey } from './Core/Support/PrivateKey';
 
+// 提示低版本 Node.js 用户尽快升级
+if (typeof process !== 'undefined' && process.versions && process.versions.node) {
+  const major = parseInt(process.versions.node.split('.')[0], 10);
+  if (major < 22 && typeof process.emitWarning === 'function') {
+    process.emitWarning(
+      `node-easywechat detected Node.js ${process.versions.node}. Please upgrade to Node.js >=22 as soon as possible; support for older versions will be dropped in a future release.`,
+      'DeprecationWarning'
+    );
+  }
+}
+
 export {
   OfficialAccount,
   OfficialAccountConfig,
