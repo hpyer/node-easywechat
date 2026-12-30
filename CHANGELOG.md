@@ -1,6 +1,13 @@
 # CHANGELOG
 
 
+## v3.7.18 (2026-12-30)
+
+- Fix: override strip-ansi@6.0.0 to ^6.0.1 to patch ansi-regex
+- Feat: warn users on Node.js <22 to upgrade
+- Fix: override sax to ^1.8.1 for Node.js <22 compatibility
+- Fix: update dependencies
+
 ## v3.7.17 (2026-06-22)
 
 - Fix: update dependencies
