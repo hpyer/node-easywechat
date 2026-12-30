@@ -4,6 +4,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  sax: ^1.8.1
+
 importers:
 
   .:
@@ -474,9 +477,9 @@ packages:
   safer-buffer@2.1.2:
     resolution: {integrity: sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==}
 
-  sax@2.0.1:
-    resolution: {integrity: sha512-3EGFTcmUfMSr5kv7XkRjsSAGgSza416ZQltLa777RtdT3vQeOO9FIisJzqe/u9dE3/MgFUg9uG5j7T+rHnJrvA==}
-    engines: {node: '>=22'}
+  sax@1.8.1:
+    resolution: {integrity: sha512-eeTfYeNqx5qwVmnVcjreqzKR0tI7o/eTIKSEUjD3Wwje1jnjM0tJSvt4uCgn3HuXbBe7gC58sGhMklF6uCSOpQ==}
+    engines: {node: '>=11.0.0'}
 
   serialize-javascript@6.0.2:
     resolution: {integrity: sha512-Saa1xPByTTq2gdeFZYLLo+RFE35NHZkAbqZeWNd3BpzppeVisAqpDjcp8dyf6uIvEqJRd46jemmyA4iFIeVk8g==}
@@ -1019,7 +1022,7 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  sax@2.0.1: {}
+  sax@1.8.1: {}
 
   serialize-javascript@6.0.2:
     dependencies:
@@ -1139,7 +1142,7 @@ snapshots:
 
   xml2js@0.6.2:
     dependencies:
-      sax: 2.0.1
+      sax: 1.8.1
       xmlbuilder: 11.0.1
 
   xmlbuilder@11.0.1: {}
